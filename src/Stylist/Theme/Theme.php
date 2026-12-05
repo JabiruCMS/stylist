@@ -16,6 +16,14 @@ use Illuminate\Support\Str;
 class Theme implements Arrayable
 {
     /**
+     * Set by consumers (e.g. AsgardCMS Workshop) - declared, as dynamic properties are deprecated since PHP 8.2.
+     */
+    public $version;
+    public $type;
+    public $changelog;
+    public $active;
+
+    /**
      * @var string
      */
     private $name;
