@@ -27,7 +27,7 @@ class UrlGenerator extends \Illuminate\Routing\UrlGenerator
         // for asset paths, but only for routes to endpoints in the application.
         $root = $this->getRootUrl($this->getScheme($secure));
 
-        $theme = Stylist::current();
+        $theme = app('stylist')->current();
 
         return $this->removeIndex($root).'/themes/'.$theme->getPath().'/'.trim($path, '/');
     }
